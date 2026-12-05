@@ -1,0 +1,20 @@
+{
+  "name": "steel_sdk",
+  "package": "steel-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة steel_sdk — مكتبة steel للغة APL للغة APL",
+  "description": "مكتبة steel للغة APL. كلمات عربية للغة APL تلف حزمة steel.",
+  "entry": "steel_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "steel-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "steel_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-steel_sdk"
+}
